@@ -13,6 +13,7 @@ import { UUIDScalarType } from 'src/engine/api/graphql/workspace-schema-builder/
 @InputType()
 export class UpdateRolePayload {
   @IsString()
+  @IsNotEmpty()
   @IsOptional()
   @Field({ nullable: true })
   label?: string;
